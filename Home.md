@@ -1,1 +1,1 @@
-Welcome to the FailFast wiki!
+[Readme & License](https://github.com/KeldOelykke/FailFast)
