@@ -1,6 +1,9 @@
 # General
 [Readme, License & Java Source](https://github.com/KeldOelykke/FailFast)
 
+# Setup
+* [SFailFast](https://github.com/KeldOelykke/FailFast/wiki/SFailFast---Setup-&-Shutdown)
+
 # Object Checks
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotNull-&-failObjectNotNull),
