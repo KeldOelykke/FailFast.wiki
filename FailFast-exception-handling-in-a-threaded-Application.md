@@ -88,7 +88,7 @@ A threaded application can react on a thrown FailFastException as follows.
 						IFailFastException failFastExceptionOrNull = SFailFast.getFailer().getFailFastExceptionOrNull();
 						if(null != failFastExceptionOrNull)
 						{
-							// add logging to warn that a fail-fast exception has been thrown away
+							// add logging to warn that a fail-fast exception has been registered
 							// Nest the fail-fast exception into a new fail-fast exception to end the application
 							throw new FailFastException("Looks like a class intercepted a fail-fast exception.", (Exception)failFastExceptionOrNull);
 						}
