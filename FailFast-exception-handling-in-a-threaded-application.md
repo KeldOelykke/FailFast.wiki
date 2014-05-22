@@ -90,7 +90,7 @@ A threaded application can react on a thrown FailFastException as follows.
 						{
 							// add logging to warn that a fail-fast exception has been registered
 							// Nest the fail-fast exception into a new fail-fast exception to end the application
-							throw new FailFastException("Looks like a class intercepted a fail-fast exception.", (Exception)failFastExceptionOrNull);
+							throw new FailFastException("A fail-fast exception has occurred.", (Exception)failFastExceptionOrNull);
 						}
 					}
 					
