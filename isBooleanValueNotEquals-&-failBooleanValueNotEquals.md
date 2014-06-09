@@ -1,7 +1,5 @@
 [BooleanValueEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/booleans/BooleanValueEqualsTest.java):
 
-`
-
 	@Test(expected=FailFastException.class)
 	public void testBooleanValueEqualsFailNoMessage() {
 		boolean valueA = false;
@@ -49,4 +47,3 @@
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
-`
