@@ -1,14 +1,14 @@
-[BooleanValueEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/booleans/BooleanValueEqualsTest.java):
+[BooleanValueNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/booleans/BooleanValueNotEqualsTest.java):
 
 	@Test(expected=FailFastException.class)
-	public void testBooleanValueEqualsFailNoMessage() {
+	public void testBooleanValueNotEqualsFailNoMessage() {
 		boolean valueA = false;
-		boolean valueB = valueA;
+		boolean valueB = true;
 		try
 		{
-			if(checker.isBooleanValueEquals(this, valueA, valueB))
+			if(checker.isBooleanValueNotEquals(this, valueA, valueB))
 			{
-				failer.failBooleanValueEquals(this, "valueA", "valueB");
+				failer.failBooleanValueNotEquals(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -19,14 +19,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanValueEqualsFailMessage() {
+	public void testBooleanValueNotEqualsFailMessage() {
 		boolean valueA = true;
-		boolean valueB = valueA;
+		boolean valueB = false;
 		try
 		{
-			if(checker.isBooleanValueEquals(this, valueA, valueB))
+			if(checker.isBooleanValueNotEquals(this, valueA, valueB))
 			{
-				failer.failBooleanValueEquals(this, "valueA", "valueB", "additional info");
+				failer.failBooleanValueNotEquals(this, "valueA", "valueB", "additional info");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -37,13 +37,13 @@
 	}
 	
 	@Test
-	public void testBooleanValueEqualsNoFail() {
+	public void testBooleanValueNotEqualsNoFail() {
 		boolean valueA = true;
-		boolean valueB = !valueA;
-		if(checker.isBooleanValueEquals(this, valueA, valueB))
+		boolean valueB = valueA;
+		if(checker.isBooleanValueNotEquals(this, valueA, valueB))
 		{
-			failer.failBooleanValueEquals(this, "valueA", "valueB");
+			failer.failBooleanValueNotEquals(this, "valueA", "valueB");
 		}
-		assertTrue("Expected valueA & valueB to pass the equals check", true);
+		assertTrue("Expected valueA & valueB to pass the not-equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
