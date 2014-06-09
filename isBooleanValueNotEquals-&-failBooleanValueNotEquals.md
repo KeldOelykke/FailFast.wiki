@@ -1,6 +1,7 @@
 [BooleanValueEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/booleans/BooleanValueEqualsTest.java):
 
 `
+
 	@Test(expected=FailFastException.class)
 	public void testBooleanValueEqualsFailNoMessage() {
 		boolean valueA = false;
