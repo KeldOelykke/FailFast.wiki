@@ -8,8 +8,8 @@
 * [Threaded Application](https://github.com/KeldOelykke/FailFast/wiki/FailFast-exception-handling-in-a-threaded-application).
 
 # Primitive Checks - boolean
-* [Equals](TBD), and
-* [Not Equals](TBD).
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueEquals-&-failBooleanValueEquals), and
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotEquals-&-failBooleanValueNotEquals).
 
 # Object Checks - Object
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
@@ -18,6 +18,6 @@
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotEquals-&-failObjectNotEquals).
 
 # Object Checks - Boolean
-* [Equals](TBD), and
-* [Not Equals](TBD).
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanEquals-&-failBooleanEquals), and
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotEquals-&-failBooleanNotEquals).
 
