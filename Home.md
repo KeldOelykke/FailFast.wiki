@@ -10,6 +10,8 @@
 # Primitive Checks - boolean
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueEquals-&-failBooleanValueEquals), and
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotEquals-&-failBooleanValueNotEquals).
+* [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse), and
+* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue).
 
 # Object Checks - Object
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
