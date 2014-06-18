@@ -20,6 +20,7 @@
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotEquals-&-failObjectNotEquals).
 
 # Object Checks - Boolean
-* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanEquals-&-failBooleanEquals), and
-* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotEquals-&-failBooleanNotEquals).
-
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanEquals-&-failBooleanEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotEquals-&-failBooleanNotEquals),
+* [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanFalse-&-failBooleanFalse), and
+* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanTrue-&-failBooleanTrue).
