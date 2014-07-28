@@ -13,6 +13,12 @@
 * [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse), and
 * [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue).
 
+# Primitive Checks - float
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals), and
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEquals-&-failFloatValueNotEquals).
+* [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEqualsAlmost-&-failFloatValueEqualsAlmost), and
+* [Not Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEqualsAlmost-&-failFloatValueNotEqualsAlmost).
+
 # Object Checks - Object
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotNull-&-failObjectNotNull),
