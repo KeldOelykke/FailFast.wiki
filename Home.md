@@ -14,6 +14,7 @@
 * [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueDefault-&-failBooleanValueDefault), and
 * [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotDefault-&-failBooleanValueNotDefault).
+
 # Primitive Checks - float
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals), and
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEquals-&-failFloatValueNotEquals).
