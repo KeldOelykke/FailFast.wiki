@@ -33,4 +33,6 @@
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanEquals-&-failBooleanEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotEquals-&-failBooleanNotEquals),
 * [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanFalse-&-failBooleanFalse),
-* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanTrue-&-failBooleanTrue).
+* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanTrue-&-failBooleanTrue),
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
+* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
