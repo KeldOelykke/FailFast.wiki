@@ -10,9 +10,10 @@
 # Primitive Checks - boolean
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueEquals-&-failBooleanValueEquals), and
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotEquals-&-failBooleanValueNotEquals).
-* [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse), and
-* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue).
-
+* [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse),
+* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue),
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueDefault-&-failBooleanValueDefault), and
+* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotDefault-&-failBooleanValueNotDefault).
 # Primitive Checks - float
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals), and
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEquals-&-failFloatValueNotEquals).
