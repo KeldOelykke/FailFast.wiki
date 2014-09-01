@@ -20,6 +20,8 @@
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEquals-&-failFloatValueNotEquals).
 * [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEqualsAlmost-&-failFloatValueEqualsAlmost),
 * [Not Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEqualsAlmost-&-failFloatValueNotEqualsAlmost).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueDefault-&-failFloatValueDefault),
+* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotDefault-&-failFloatValueNotDefault).
 
 # Object Checks - Object
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
