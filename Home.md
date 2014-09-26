@@ -1,3 +1,5 @@
+![Cloudbees is Cool!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Built-on-CB-1.png)
+
 # General
 [Readme, License & Java Source](https://github.com/KeldOelykke/FailFast)
 
