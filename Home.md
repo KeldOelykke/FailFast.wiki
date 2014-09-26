@@ -1,9 +1,7 @@
-![Cloudbees is Cool!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Built-on-CB-1.png)
-
-![You know it makes sense!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Powered-by-CB.png)
-
 # General
-[Readme, License & Java Source](https://github.com/KeldOelykke/FailFast)
+[Readme, License, Source & Jar](https://github.com/KeldOelykke/FailFast)
+
+![Cloudbees is Cool!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Built-on-CB-1.png)
 
 # Setup
 * [SFailFast](https://github.com/KeldOelykke/FailFast/wiki/SFailFast: Setup-&-Shutdown)
@@ -48,3 +46,5 @@
 * [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanTrue-&-failBooleanTrue),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
 * [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
+
+![You know it makes sense!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Powered-by-CB.png)
