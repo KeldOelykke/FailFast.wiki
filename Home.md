@@ -47,4 +47,12 @@
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
 * [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
 
+# Object Checks - String
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNull-&-failStringNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNull-&-failStringNotNull),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringEquals-&-failStringEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEquals-&-failStringNotEquals),
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isStringDefault-&-failStringDefault),
+* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault).
+
 ![You know it makes sense!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Powered-by-CB.png)
