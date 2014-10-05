@@ -15,7 +15,7 @@
 * [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse),
 * [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueDefault-&-failBooleanValueDefault),
-* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotDefault-&-failBooleanValueNotDefault).
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotDefault-&-failBooleanValueNotDefault).
 
 # Primitive Checks - float
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals),
@@ -23,7 +23,7 @@
 * [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEqualsAlmost-&-failFloatValueEqualsAlmost),
 * [Not Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEqualsAlmost-&-failFloatValueNotEqualsAlmost).
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueDefault-&-failFloatValueDefault),
-* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotDefault-&-failFloatValueNotDefault).
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotDefault-&-failFloatValueNotDefault).
 * [Less](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueLess-&-failFloatValueLess),
 * [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueLessEquals-&-failFloatValueLessEquals).
 * [Greater](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueGreater-&-failFloatValueGreater),
@@ -45,7 +45,7 @@
 * [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanFalse-&-failBooleanFalse),
 * [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanTrue-&-failBooleanTrue),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
-* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
 
 # Object Checks - String
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNull-&-failStringNull),
@@ -53,6 +53,10 @@
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringEquals-&-failStringEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEquals-&-failStringNotEquals),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isStringDefault-&-failStringDefault),
-* [NotDefault](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault).
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault),
+* [Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringEmpty-&-failStringEmpty),
+* [Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEmpty-&-failStringNotEmpty),
+* [Null | Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNullOrEmpty-&-failStringNullOrEmpty),
+* [Not Null & Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNullAndNotEmpty-&-failStringNotNullAndNotEmpty).
 
 ![You know it makes sense!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Powered-by-CB.png)
