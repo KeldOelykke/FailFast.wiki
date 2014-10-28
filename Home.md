@@ -57,6 +57,14 @@
 * [Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringEmpty-&-failStringEmpty),
 * [Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEmpty-&-failStringNotEmpty),
 * [Null | Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNullOrEmpty-&-failStringNullOrEmpty),
-* [Not Null & Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNullAndNotEmpty-&-failStringNotNullAndNotEmpty).
+* [Not Null & Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNullAndNotEmpty-&-failStringNotNullAndNotEmpty),
+* [With Prefix](https://github.com/KeldOelykke/FailFast/wiki/isStringWithPrefix-&-failStringWithPrefix),
+* [Without Prefix](https://github.com/KeldOelykke/FailFast/wiki/isStringWithoutPrefix-&-failStringWithoutPrefix),
+* [With Substring](https://github.com/KeldOelykke/FailFast/wiki/isStringWithSubstring-&-failStringWithSubstring),
+* [Without Substring](https://github.com/KeldOelykke/FailFast/wiki/isStringWithoutSubstring-&-failStringWithoutSubstring),
+* [With Postfix](https://github.com/KeldOelykke/FailFast/wiki/isStringWithPostfix-&-failStringWithPostfix),
+* [Without Postfix](https://github.com/KeldOelykke/FailFast/wiki/isStringWithoutPostfix-&-failStringWithoutPostfix),
+* [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
+* [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
 ![You know it makes sense!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Powered-by-CB.png)
