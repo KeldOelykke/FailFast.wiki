@@ -15,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +28,15 @@
 		{
 			if(checker.isFloatValueDefault(this, valueA))
 			{
-				failer.failFloatValueDefault(this, "valueA", "additional info");
+				failer.failFloatValueDefault(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -61,6 +65,16 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
+
+***
+
+*FloatValueDefaultTest.testFloatValueChangedDefaultFail: boolean 'valueA'(1.0) is default(1.0).*
+
+*FloatValueDefaultTest.testFloatValueDefaultFailMessage: float 'valueA'(0.0) is default(0.0). Extra info goes here.*
+
+*FloatValueDefaultTest.testFloatValueDefaultFailNoMessage: boolean 'valueA'(0.0) is default(0.0).*
