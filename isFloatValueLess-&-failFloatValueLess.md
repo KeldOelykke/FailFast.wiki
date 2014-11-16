@@ -16,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,13 +30,15 @@
 		{
 			if(checker.isFloatValueLess(this, valueA, valueB))
 			{
-				failer.failFloatValueLess(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueLess(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -49,3 +53,9 @@
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*FloatValueLessTest.testFloatValueLessFailMessage: float 'valueA'(0.123) is less than float 'valueB'(0.124). Extra info goes here.*
+
+*FloatValueLessTest.testFloatValueLessFailNoMessage: float 'valueA'(0.123) is less than float 'valueB'(0.124).*
