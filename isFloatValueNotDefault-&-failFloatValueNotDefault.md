@@ -15,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +28,15 @@
 		{
 			if(checker.isFloatValueNotDefault(this, valueA))
 			{
-				failer.failFloatValueNotDefault(this, "valueA", "additional info");
+				failer.failFloatValueNotDefault(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -58,3 +62,9 @@
 		assertTrue("Expected valueA not to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*FloatValueNotDefaultTest.testFloatValueNotDefaultFailMessage: boolean 'valueA'(1.0) is NOT default(0.0). Extra info goes here.*
+
+*FloatValueNotDefaultTest.testFloatValueNotDefaultFailNoMessage: float 'valueA'(1.0) is NOT default(0.0).*
