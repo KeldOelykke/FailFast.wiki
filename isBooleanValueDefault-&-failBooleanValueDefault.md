@@ -15,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +28,15 @@
 		{
 			if(checker.isBooleanValueDefault(this, valueA))
 			{
-				failer.failBooleanValueDefault(this, "valueA", "additional info");
+				failer.failBooleanValueDefault(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -61,6 +65,16 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
+
+***
+
+*BooleanValueDefaultTest.testBooleanValueChangedDefaultFail: boolean 'valueA'(true) is default(true).*
+
+*BooleanValueDefaultTest.testBooleanValueDefaultFailNoMessage: boolean 'valueA'(false) is default(false).*
+
+*BooleanValueDefaultTest.testBooleanValueDefaultFailMessage: boolean 'valueA'(false) is default(false). Extra info goes here.*
