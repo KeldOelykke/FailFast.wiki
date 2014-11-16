@@ -3,13 +3,13 @@
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanTrueFailNoMessage() {
-		Boolean referenceA = Boolean.TRUE;
+	public void testBooleanValueTrueFailNoMessage() {
+		boolean valueA = true;
 		try
 		{
-			if(checker.isBooleanTrue(this, referenceA))
+			if(checker.isBooleanValueTrue(this, valueA))
 			{
-				failer.failBooleanTrue(this, "referenceA");
+				failer.failBooleanValueTrue(this, "valueA");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -22,13 +22,13 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanTrueFailMessage() {
-		Boolean referenceA = Boolean.TRUE;
+	public void testBooleanValueTrueFailMessage() {
+		boolean valueA = true;
 		try
 		{
-			if(checker.isBooleanTrue(this, referenceA))
+			if(checker.isBooleanValueTrue(this, valueA))
 			{
-				failer.failBooleanTrue(this, "referenceA", "Extra info goes here");
+				failer.failBooleanValueTrue(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -41,29 +41,18 @@
 	}
 	
 	@Test
-	public void testBooleanNullNoFail() {
-		Boolean referenceA = null;
-		if(checker.isBooleanTrue(this, referenceA))
+	public void testBooleanValueFalseNoFail() {
+		boolean valueA = false;
+		if(checker.isBooleanValueTrue(this, valueA))
 		{
-			failer.failBooleanTrue(this, "referenceA");
+			failer.failBooleanValueTrue(this, "valueA");
 		}
-		assertTrue("Expected referenceA not to pass the check", true);
-		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
-	}
-
-	@Test
-	public void testBooleanFalseNoFail() {
-		Boolean referenceA = Boolean.FALSE;
-		if(checker.isBooleanTrue(this, referenceA))
-		{
-			failer.failBooleanTrue(this, "referenceA");
-		}
-		assertTrue("Expected referenceA not to pass the check", true);
+		assertTrue("Expected valueA not to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
 ***
 
-*BooleanTrueTest.testBooleanTrueFailMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true). Extra info goes here.*
+*BooleanValueTrueTest.testBooleanValueTrueFailNoMessage: boolean 'valueA'(true) is equal to true(true).*
 
-*BooleanTrueTest.testBooleanTrueFailNoMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true).*
+*BooleanValueTrueTest.testBooleanValueTrueFailMessage: boolean 'valueA'(true) is equal to true(true). Extra info goes here.*
