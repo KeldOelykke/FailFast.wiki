@@ -1,49 +1,60 @@
 [BooleanValueEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/booleans/BooleanValueEqualsTest.java):
 
+	// 3rd - normal cases
+	
 	@Test(expected=FailFastException.class)
-	public void testBooleanValueEqualsFailNoMessage() {
-		boolean valueA = false;
-		boolean valueB = valueA;
+	public void testBooleanEqualsFailNoMessage() {
+		Boolean referenceA = Boolean.FALSE;
+		Boolean referenceB = referenceA;
 		try
 		{
-			if(checker.isBooleanValueEquals(this, valueA, valueB))
+			if(checker.isBooleanEquals(this, referenceA, referenceB))
 			{
-				failer.failBooleanValueEquals(this, "valueA", "valueB");
+				failer.failBooleanEquals(this, "referenceA", "referenceB");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanValueEqualsFailMessage() {
-		boolean valueA = true;
-		boolean valueB = valueA;
+	public void testBooleanEqualsFailMessage() {
+		Boolean referenceA = Boolean.TRUE;
+		Boolean referenceB = referenceA;
 		try
 		{
-			if(checker.isBooleanValueEquals(this, valueA, valueB))
+			if(checker.isBooleanEquals(this, referenceA, referenceB))
 			{
-				failer.failBooleanValueEquals(this, "valueA", "valueB", "additional info");
+				failer.failBooleanEquals(this, "referenceA", "referenceB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test
-	public void testBooleanValueEqualsNoFail() {
-		boolean valueA = true;
-		boolean valueB = !valueA;
-		if(checker.isBooleanValueEquals(this, valueA, valueB))
+	public void testBooleanEqualsNoFail() {
+		Boolean referenceA = Boolean.TRUE;
+		Boolean referenceB = !referenceA;
+		if(checker.isBooleanEquals(this, referenceA, referenceB))
 		{
-			failer.failBooleanValueEquals(this, "valueA", "valueB");
+			failer.failBooleanEquals(this, "referenceA", "referenceB");
 		}
-		assertTrue("Expected valueA & valueB to pass the equals check", true);
+		assertTrue("Expected referenceA & referenceB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+
+Output:
+BooleanEqualsTest.testBooleanEqualsFailMessage: Boolean 'referenceA'(true) is equal to Boolean 'referenceB'(true). Extra info goes here.
+BooleanEqualsTest.testBooleanEqualsFailNoMessage: Boolean 'referenceA'(false) is equal to Boolean 'referenceB'(false).
