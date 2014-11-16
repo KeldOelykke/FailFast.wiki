@@ -55,6 +55,8 @@
 	}
 
 
-Output:
-BooleanEqualsTest.testBooleanEqualsFailMessage: Boolean 'referenceA'(true) is equal to Boolean 'referenceB'(true). Extra info goes here.
-BooleanEqualsTest.testBooleanEqualsFailNoMessage: Boolean 'referenceA'(false) is equal to Boolean 'referenceB'(false).
+***
+
+*BooleanEqualsTest.testBooleanEqualsFailNoMessage: Boolean 'referenceA'(false) is equal to Boolean 'referenceB'(false).
+BooleanEqualsTest.testBooleanEqualsFailMessage: Boolean 'referenceA'(true) is equal to Boolean 'referenceB'(true). Extra info goes here.*
+
