@@ -17,7 +17,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -30,13 +32,15 @@
 		{
 			if(checker.isFloatValueOutside(this, valueA, valueMin, valueMax))
 			{
-				failer.failFloatValueOutside(this, "valueA", "additional info");
+				failer.failFloatValueOutside(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -53,43 +57,7 @@
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
-	@Test(expected=FailFastException.class)
-	public void testFloatValueOutsideFailValuesAndNoMessage() {
-		float valueA = 0.124f;
-		float valueMin = -valueA;
-		float valueMax = 0.123f;
-		try
-		{
-			if(checker.isFloatValueOutside(this, valueA, valueMin, valueMax))
-			{
-				failer.failFloatValueOutside(this, "valueA", valueMin, valueMax);
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
 	
-	@Test(expected=FailFastException.class)
-	public void testFloatValueOutsideFailValuesAndMessage() {
-		float valueA = -0.124f;
-		float valueMin = -0.123f;
-		float valueMax = 0.123f;
-		try
-		{
-			if(checker.isFloatValueOutside(this, valueA, valueMin, valueMax))
-			{
-				failer.failFloatValueOutside(this, "valueA", valueMin, valueMax, "additional info");
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
 	
 	// 4th - corner cases
 	
@@ -108,7 +76,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -121,13 +91,15 @@
 		{
 			if(checker.isFloatValueOutside(this, valueA, valueMin, valueMax))
 			{
-				failer.failFloatValueOutside(this, "valueA", "additional info");
+				failer.failFloatValueOutside(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -140,12 +112,26 @@
 		{
 			if(checker.isFloatValueOutside(this, valueA, valueMin, valueMax))
 			{
-				failer.failFloatValueOutside(this, "valueA", "additional info");
+				failer.failFloatValueOutside(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
+
+***
+
+*FloatValueOutsideTest.testFloatValueOutsideFailMinusZeroVsZero: float 'valueA'(1.4E-45) is outside float range [0.0;0.0]. Extra info goes here.*
+
+*FloatValueOutsideTest.testFloatValueOutsideFailFloatMax: float 'valueA'(3.4028235E38) is outside float range [1.4E-45;3.4028233E38]. Extra info goes here.*
+
+*FloatValueOutsideTest.testFloatValueOutsideFailFloatMin: float 'valueA'(1.4E-45) is outside float range [2.8E-45;3.4028235E38].*
+
+*FloatValueOutsideTest.testFloatValueOutsideFailMessage: float 'valueA'(0.122) is outside float range [0.124;0.123]. Extra info goes here.*
+
+*FloatValueOutsideTest.testFloatValueOutsideFailNoMessage: float 'valueA'(0.121) is outside float range [0.122;0.123].*
