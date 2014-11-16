@@ -3,14 +3,14 @@
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanNotEqualsFailNoMessage() {
-		Boolean referenceA = Boolean.FALSE;
-		Boolean referenceB = Boolean.TRUE;
+	public void testBooleanValueNotEqualsFailNoMessage() {
+		boolean valueA = false;
+		boolean valueB = true;
 		try
 		{
-			if(checker.isBooleanNotEquals(this, referenceA, referenceB))
+			if(checker.isBooleanValueNotEquals(this, valueA, valueB))
 			{
-				failer.failBooleanNotEquals(this, "referenceA", "referenceB");
+				failer.failBooleanValueNotEquals(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -23,14 +23,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanNotEqualsFailMessage() {
-		Boolean referenceA = Boolean.TRUE;
-		Boolean referenceB = Boolean.FALSE;
+	public void testBooleanValueNotEqualsFailMessage() {
+		boolean valueA = true;
+		boolean valueB = false;
 		try
 		{
-			if(checker.isBooleanNotEquals(this, referenceA, referenceB))
+			if(checker.isBooleanValueNotEquals(this, valueA, valueB))
 			{
-				failer.failBooleanNotEquals(this, "referenceA", "referenceB", "Extra info goes here");
+				failer.failBooleanValueNotEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -43,18 +43,19 @@
 	}
 	
 	@Test
-	public void testBooleanNotEqualsNoFail() {
-		Boolean referenceA = Boolean.TRUE;
-		Boolean referenceB = referenceA;
-		if(checker.isBooleanNotEquals(this, referenceA, referenceB))
+	public void testBooleanValueNotEqualsNoFail() {
+		boolean valueA = true;
+		boolean valueB = valueA;
+		if(checker.isBooleanValueNotEquals(this, valueA, valueB))
 		{
-			failer.failBooleanNotEquals(this, "referenceA", "referenceB");
+			failer.failBooleanValueNotEquals(this, "valueA", "valueB");
 		}
-		assertTrue("Expected referenceA & referenceB to pass the not-equals check", true);
+		assertTrue("Expected valueA & valueB to pass the not-equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
 ***
 
-*BooleanNotEqualsTest.testBooleanNotEqualsFailNoMessage: Boolean 'referenceA'(false) is NOT equal to Boolean 'referenceB'(true).
-BooleanNotEqualsTest.testBooleanNotEqualsFailMessage: Boolean 'referenceA'(true) is NOT equal to Boolean 'referenceB'(false). Extra info goes here.*
+*BooleanValueNotEqualsTest.testBooleanValueNotEqualsFailNoMessage: boolean 'valueA'(false) is NOT equal to boolean 'valueB'(true).*
+
+*BooleanValueNotEqualsTest.testBooleanValueNotEqualsFailMessage: boolean 'valueA'(true) is NOT equal to boolean 'valueB'(false). Extra info goes here.*
