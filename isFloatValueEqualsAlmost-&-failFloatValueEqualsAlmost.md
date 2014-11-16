@@ -16,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,13 +30,15 @@
 		{
 			if(checker.isFloatValueEqualsAlmost(this, valueA, valueB))
 			{
-				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -50,43 +54,7 @@
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
-
-	@Test(expected=FailFastException.class)
-	public void testFloatValueEqualsAlmostFailValuesAndNoMessage() {
-		float valueA = 0.123f;
-		float valueB = valueA;
-		try
-		{
-			if(checker.isFloatValueEqualsAlmost(this, valueA, valueB))
-			{
-				failer.failFloatValueEqualsAlmost(this, "valueA", valueA, "valueB", valueB);
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
 	
-	@Test(expected=FailFastException.class)
-	public void testFloatValueEqualsAlmostFailValuesAndMessage() {
-		float valueA = 0.1234f;
-		float valueB = valueA;
-		try
-		{
-			if(checker.isFloatValueEqualsAlmost(this, valueA, valueB))
-			{
-				failer.failFloatValueEqualsAlmost(this, "valueA", valueA, "valueB", valueB, "additional info");
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
-
 	// 4th - method override cases
 	
 	@Test(expected=FailFastException.class)
@@ -103,7 +71,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -115,13 +85,15 @@
 		{
 			if(checker.isFloatValueEqualsAlmost(this, valueA, valueB, 0.011f))
 			{
-				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -201,7 +173,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -213,13 +187,15 @@
 		{
 			if(checker.isFloatValueEqualsAlmost(this, valueA, valueB))
 			{
-				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -231,12 +207,30 @@
 		{
 			if(checker.isFloatValueEqualsAlmost(this, valueA, valueB))
 			{
-				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueEqualsAlmost(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
+
+***
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostOverrideFailMessage: float 'valueA'(0.11) is equal or almost equal to float 'valueB'(0.1) - it is within range [0.09899989;0.1210001]. Extra info goes here.*
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostFailMessage: float 'valueA'(0.1234) is equal or almost equal to float 'valueB'(0.1234) - it is within range [0.12338988;0.12341012]. Extra info goes here.*
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostFailZeroVsZero: float 'valueA'(0.0) is equal or almost equal to float 'valueB'(0.0) - it is within range [-1.0E-5;1.0E-5].*
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostFailMinusAlmostZeroVsZero: float 'valueA'(-1.0E-5) is equal or almost equal to float 'valueB'(0.0) - it is within range [-2.0000009E-5;1.0004442E-11]. Extra info goes here.*
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostOverrideFailNoMessage: float 'valueA'(0.121) is equal or almost equal to float 'valueB'(0.12) - it is within range [0.119899884;0.122100115].*
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostFailNoMessage: float 'valueA'(0.123) is equal or almost equal to float 'valueB'(0.123) - it is within range [0.12298988;0.12301012].*
+
+*FloatValueEqualsAlmostTest.testFloatValueEqualsAlmostFailAlmostZeroVsZero: float 'valueA'(1.0E-5) is equal or almost equal to float 'valueB'(0.0) - it is within range [-1.0004442E-11;2.0000009E-5]. Extra info goes here.*
