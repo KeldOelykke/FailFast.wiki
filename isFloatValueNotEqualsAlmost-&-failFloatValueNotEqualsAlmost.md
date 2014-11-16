@@ -16,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,13 +30,15 @@
 		{
 			if(checker.isFloatValueNotEqualsAlmost(this, valueA, valueB))
 			{
-				failer.failFloatValueNotEqualsAlmost(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueNotEqualsAlmost(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -49,7 +53,7 @@
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
-
+	
 
 
 	// 4tf - method override cases
@@ -60,7 +64,7 @@
 		float valueB = 0.12f;
 		try
 		{
-			if(checker.isFloatValueNotEqualsAlmost(this, valueA, valueB, 0.001f))
+			if(checker.isFloatValueNotEqualsAlmost(this, valueA, valueB, 0.0001f))
 			{
 				failer.failFloatValueNotEqualsAlmost(this, "valueA", "valueB");
 			}
@@ -68,7 +72,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -80,13 +86,15 @@
 		{
 			if(checker.isFloatValueNotEqualsAlmost(this, valueA, valueB, 0.01f))
 			{
-				failer.failFloatValueNotEqualsAlmost(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueNotEqualsAlmost(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -102,38 +110,12 @@
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
-	@Test(expected=FailFastException.class)
-	public void testFloatValueNotEqualsAlmostOverrideFailValuesNoMessage() {
-		float valueA = 0.121f;
-		float valueB = 0.12f;
-		try
-		{
-			if(checker.isFloatValueNotEqualsAlmost(this, valueA, valueB, 0.0001f))
-			{
-				failer.failFloatValueNotEqualsAlmost(this, "valueA", valueA, "valueB", valueB);
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
-	
-	@Test(expected=FailFastException.class)
-	public void testFloatValueNotEqualsAlmostOverrideFailValuesMessage() {
-		float valueA = 0.111f;
-		float valueB = 0.1f;
-		try
-		{
-			if(checker.isFloatValueNotEqualsAlmost(this, valueA, valueB, 0.01f))
-			{
-				failer.failFloatValueNotEqualsAlmost(this, "valueA", valueA, "valueB", valueB, "additional info");
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
+***
+
+*FloatValueNotEqualsAlmostTest.testFloatValueNotEqualsAlmostFailNoMessage: float 'valueA'(0.123) is NOT equal and NOT almost equal to float 'valueB'(0.1241) - it is outside range [0.12298988;0.12301012].*
+
+*FloatValueNotEqualsAlmostTest.testFloatValueNotEqualsAlmostOverrideFailNoMessage: float 'valueA'(0.121) is NOT equal and NOT almost equal to float 'valueB'(0.12) - it is outside range [0.12089988;0.12110011].*
+
+*FloatValueNotEqualsAlmostTest.testFloatValueNotEqualsAlmostFailMessage: float 'valueA'(0.1241) is NOT equal and NOT almost equal to float 'valueB'(0.123) - it is outside range [0.124089874;0.12411012]. Extra info goes here.*
+
+*FloatValueNotEqualsAlmostTest.testFloatValueNotEqualsAlmostOverrideFailMessage: float 'valueA'(0.111) is NOT equal and NOT almost equal to float 'valueB'(0.1) - it is outside range [0.10099989;0.1210001]. Extra info goes here.*
