@@ -1,5 +1,7 @@
 [FloatValueEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/floats/FloatValueEqualsTest.java):
 
+	// 3rd - normal cases
+	
 	@Test(expected=FailFastException.class)
 	public void testFloatValueEqualsFailNoMessage() {
 		float valueA = 0.123f;
@@ -14,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +30,15 @@
 		{
 			if(checker.isFloatValueEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueEquals(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -47,3 +53,9 @@
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*FloatValueEqualsTest.testFloatValueEqualsFailMessage: float 'valueA'(0.1234) is equal to float 'valueB'(0.1234). Extra info goes here.*
+
+*FloatValueEqualsTest.testFloatValueEqualsFailNoMessage: float 'valueA'(0.123) is equal to float 'valueB'(0.123).*
