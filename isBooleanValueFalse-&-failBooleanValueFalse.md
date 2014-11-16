@@ -65,4 +65,5 @@
 ***
 
 *BooleanFalseTest.testBooleanFalseFailNoMessage: Boolean 'referenceA'(false) is 'Boolean.False'(false).
+
 BooleanFalseTest.testBooleanFalseFailMessage: Boolean 'referenceA'(false) is 'Boolean.False'(false). Extra info goes here.*
