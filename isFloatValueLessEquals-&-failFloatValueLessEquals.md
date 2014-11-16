@@ -16,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,13 +30,15 @@
 		{
 			if(checker.isFloatValueLessEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueLessEquals(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueLessEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -52,7 +56,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -64,13 +70,15 @@
 		{
 			if(checker.isFloatValueLessEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueLessEquals(this, "valueA", "valueB", "additional info");
+				failer.failFloatValueLessEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -85,3 +93,13 @@
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*FloatValueLessEqualsTest.testFloatValueLessFailMessage: float 'valueA'(0.123) is less than or equal to float 'valueB'(0.124). Extra info goes here.*
+
+*FloatValueLessEqualsTest.testFloatValueEqualsFailMessage: float 'valueA'(-0.124) is less than or equal to float 'valueB'(-0.124). Extra info goes here.*
+
+*FloatValueLessEqualsTest.testFloatValueLessFailNoMessage: float 'valueA'(-0.123) is less than or equal to float 'valueB'(0.123).*
+
+*FloatValueLessEqualsTest.testFloatValueEqualsFailNoMessage: float 'valueA'(0.124) is less than or equal to float 'valueB'(0.124).*
