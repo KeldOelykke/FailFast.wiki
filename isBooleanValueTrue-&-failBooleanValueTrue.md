@@ -66,5 +66,4 @@
 
 *BooleanTrueTest.testBooleanTrueFailMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true). Extra info goes here.
 
-BooleanTrueTest.testBooleanTrueFailNoMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true).
-*
+BooleanTrueTest.testBooleanTrueFailNoMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true).*
