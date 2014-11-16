@@ -3,13 +3,13 @@
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanFalseFailNoMessage() {
-		Boolean referenceA = Boolean.FALSE;
+	public void testBooleanValueFalseFailNoMessage() {
+		boolean valueA = false;
 		try
 		{
-			if(checker.isBooleanFalse(this, referenceA))
+			if(checker.isBooleanValueFalse(this, valueA))
 			{
-				failer.failBooleanFalse(this, "referenceA");
+				failer.failBooleanValueFalse(this, "valueA");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -22,13 +22,13 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanFalseFailMessage() {
-		Boolean referenceA = Boolean.FALSE;
+	public void testBooleanValueFalseFailMessage() {
+		boolean valueA = false;
 		try
 		{
-			if(checker.isBooleanFalse(this, referenceA))
+			if(checker.isBooleanValueFalse(this, valueA))
 			{
-				failer.failBooleanFalse(this, "referenceA", "Extra info goes here");
+				failer.failBooleanValueFalse(this, "valueA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -41,29 +41,19 @@
 	}
 	
 	@Test
-	public void testBooleanNullNoFail() {
-		Boolean referenceA = null;
-		if(checker.isBooleanFalse(this, referenceA))
+	public void testBooleanValueTrueNoFail() {
+		boolean valueA = true;
+		if(checker.isBooleanValueFalse(this, valueA))
 		{
-			failer.failBooleanFalse(this, "referenceA");
+			failer.failBooleanValueFalse(this, "valueA");
 		}
-		assertTrue("Expected referenceA not to pass the check", true);
-		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
-	}
-	
-	@Test
-	public void testBooleanTrueNoFail() {
-		Boolean referenceA = Boolean.TRUE;
-		if(checker.isBooleanFalse(this, referenceA))
-		{
-			failer.failBooleanFalse(this, "referenceA");
-		}
-		assertTrue("Expected referenceA not to pass the check", true);
+		assertTrue("Expected valueA not to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
 ***
 
-*BooleanFalseTest.testBooleanFalseFailNoMessage: Boolean 'referenceA'(false) is 'Boolean.False'(false).*
+*BooleanValueFalseTest.testBooleanValueFalseFailMessage: boolean 'valueA'(false) is false(false). Extra info goes here.*
 
-*BooleanFalseTest.testBooleanFalseFailMessage: Boolean 'referenceA'(false) is 'Boolean.False'(false). Extra info goes here.*
+*BooleanValueFalseTest.testBooleanValueFalseFailNoMessage: boolean 'valueA'(false) is false(false).
+*
