@@ -49,6 +49,14 @@
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
 
+# Object Checks - Enum
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isEnumNull-&-failEnumNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotNull-&-failEnumNotNull),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isEnumEquals-&-failEnumEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotEquals-&-failEnumNotEquals),
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumDefault-&-failEnumDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotDefault-&-failEnumNotDefault).
+
 # Object Checks - String
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNull-&-failStringNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNull-&-failStringNotNull),
