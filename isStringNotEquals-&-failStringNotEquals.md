@@ -16,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,16 +30,18 @@
 		{
 			if(checker.isStringNotEquals(this, referenceA, referenceB))
 			{
-				failer.failStringNotEquals(this, "referenceA", "referenceB", "additional info");
+				failer.failStringNotEquals(this, "referenceA", "referenceB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
-	
+
 	@Test
 	public void testStringNotEqualsNoFail() {
 		String referenceA = "foo";
@@ -49,3 +53,9 @@
 		assertTrue("Expected referenceA & referenceB to pass the not-equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*StringNotEqualsTest.testStringNotEqualsFailNoMessage: String 'referenceA'() is NOT equal to String 'referenceB'(foo).*
+
+*StringNotEqualsTest.testStringNotEqualsFailMessage: String 'referenceA'(foo) is NOT equal to String 'referenceB'(). Extra info goes here.*
