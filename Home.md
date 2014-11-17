@@ -35,7 +35,9 @@
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotNull-&-failObjectNotNull),
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isObjectEquals-&-failObjectEquals),
-* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotEquals-&-failObjectNotEquals).
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotEquals-&-failObjectNotEquals),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isObjectSame-&-failObjectSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotSame-&-failObjectNotSame).
 
 # Object Checks - Boolean
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNull-&-failBooleanNull),
