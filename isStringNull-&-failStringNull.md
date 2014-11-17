@@ -15,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +28,15 @@
 		{
 			if(checker.isStringNull(this, referenceNull))
 			{
-				failer.failStringNull(this, "referenceNull", "additional info");
+				failer.failStringNull(this, "referenceNull", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -46,3 +50,10 @@
 		assertTrue("Expected referenceNotNull to pass the null check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*StringNullTest.testStringNullFailMessage: String 'referenceNull'(null) is null. Extra info goes here.*
+
+*StringNullTest.testStringNullFailNoMessage: String 'referenceNull'(null) is null.*
+
