@@ -5,42 +5,42 @@
 	@Test
 	public void testStringNullWithNullSubstringNoFail() {
 		String referenceA = null;
-		String referenceB = null;
+		String substring = null;
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & substring to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test
 	public void testStringEmptyWithNullSubstringNoFail() {
 		String referenceA = "";
-		String referenceB = null;
+		String substring = null;
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & substring to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test
 	public void testStringNonEmptyWithNullSubstringNoFail() {
 		String referenceA = "okay";
-		String referenceB = null;
+		String substring = null;
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & substring to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
@@ -48,135 +48,162 @@
 	@Test
 	public void testStringNullWithEmptySubstringNoFail() {
 		String referenceA = null;
-		String referenceB = "";
+		String substring = "";
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & substring to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringEmptyWithEmptySubstringFail() {
 		String referenceA = "";
-		String referenceB = "";
+		String substring = "";
 		try
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithEmptySubstringFail() {
 		String referenceA = "okay";
-		String referenceB = "";
+		String substring = "";
 		try
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test
 	public void testStringNonEmptyWithNonMatchingSubstringNoFail() {
 		String referenceA = "okay";
-		String referenceB = "xyz";
+		String substring = "xyz";
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & substring to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithMatchingPrefixFail() {
 		String referenceA = "okay";
-		String referenceB = "ok";
+		String substring = "ok";
 		try
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithMatchingSubstringFailMessage() {
 		String referenceA = "okay";
-		String referenceB = "ka";
+		String substring = "ka";
 		try
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB", "additional info");
+				failer.failStringWithSubstring(this, "referenceA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithMatchingPostfixFail() {
 		String referenceA = "okay";
-		String referenceB = "ay";
+		String substring = "ay";
 		try
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB");
+				failer.failStringWithSubstring(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithSelfSubstringFailMessage() {
 		String referenceA = "okay";
-		String referenceB = referenceA;
+		String substring = referenceA;
 		try
 		{
-			if(checker.isStringWithSubstring(this, referenceA, referenceB))
+			if(checker.isStringWithSubstring(this, referenceA, substring))
 			{
-				failer.failStringWithSubstring(this, "referenceA", "referenceB", "additional info");
+				failer.failStringWithSubstring(this, "referenceA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
+
+***
+
+*StringWithSubstringTest.testStringNonEmptyWithEmptySubstringFail: String 'referenceA'(okay) has substring().*
+
+*StringWithSubstringTest.testStringNonEmptyWithMatchingPostfixFail: String 'referenceA'(okay) has substring(ay).*
+
+*StringWithSubstringTest.testStringNonEmptyWithSelfSubstringFailMessage: String 'referenceA'(okay) has substring(okay). Extra info goes here.*
+
+*StringWithSubstringTest.testStringNonEmptyWithMatchingSubstringFailMessage: String 'referenceA'(okay) has substring(ka). Extra info goes here.*
+
+*StringWithSubstringTest.testStringEmptyWithEmptySubstringFail: String 'referenceA'() has substring().*
+
+*StringWithSubstringTest.testStringNonEmptyWithMatchingPrefixFail: String 'referenceA'(okay) has substring(ok).*
+
