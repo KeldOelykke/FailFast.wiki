@@ -15,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +28,15 @@
 		{
 			if(checker.isStringNotNullAndNotEmpty(this, referenceA))
 			{
-				failer.failStringNotNullAndNotEmpty(this, "referenceA", "additional info");
+				failer.failStringNotNullAndNotEmpty(this, "referenceA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -56,4 +60,11 @@
 		assertTrue("Expected referenceA not to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*StringNotNullAndNotEmptyTest.testStringNotNullAndNotEmptyFailNoMessage: String 'referenceA'(foo) is NOT null and NOT empty().*
+
+*StringNotNullAndNotEmptyTest.testStringNotNullAndNotEmptyFailMessage: String 'referenceA'(bar) is NOT null and NOT empty(). Extra info goes here.*
+
 	
