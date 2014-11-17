@@ -1,5 +1,7 @@
 [BooleanTrueTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/booleans/BooleanTrueTest.java):
 
+	// 3rd - normal cases
+	
 	@Test(expected=FailFastException.class)
 	public void testBooleanTrueFailNoMessage() {
 		Boolean referenceA = Boolean.TRUE;
@@ -13,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -24,13 +28,15 @@
 		{
 			if(checker.isBooleanTrue(this, referenceA))
 			{
-				failer.failBooleanTrue(this, "referenceA", "additional info");
+				failer.failBooleanTrue(this, "referenceA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -55,3 +61,9 @@
 		assertTrue("Expected referenceA not to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*BooleanTrueTest.testBooleanTrueFailMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true). Extra info goes here.*
+
+*BooleanTrueTest.testBooleanTrueFailNoMessage: Boolean 'referenceA'(true) is equal to 'Boolean.True'(true).*
