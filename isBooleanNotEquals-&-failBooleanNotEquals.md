@@ -1,5 +1,7 @@
 [BooleanNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/booleans/BooleanNotEqualsTest.java):
 
+	// 3rd - normal cases
+	
 	@Test(expected=FailFastException.class)
 	public void testBooleanNotEqualsFailNoMessage() {
 		Boolean referenceA = Boolean.FALSE;
@@ -14,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +30,15 @@
 		{
 			if(checker.isBooleanNotEquals(this, referenceA, referenceB))
 			{
-				failer.failBooleanNotEquals(this, "referenceA", "referenceB", "additional info");
+				failer.failBooleanNotEquals(this, "referenceA", "referenceB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -47,3 +53,9 @@
 		assertTrue("Expected referenceA & referenceB to pass the not-equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*BooleanNotEqualsTest.testBooleanNotEqualsFailMessage: Boolean 'referenceA'(true) is NOT equal to Boolean 'referenceB'(false). Extra info goes here.*
+
+*BooleanNotEqualsTest.testBooleanNotEqualsFailNoMessage: Boolean 'referenceA'(false) is NOT equal to Boolean 'referenceB'(true).*
