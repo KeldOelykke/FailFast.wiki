@@ -3,75 +3,59 @@
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanDefaultFailNoMessage() {
+	public void testBooleanEqualsFailNoMessage() {
 		Boolean referenceA = Boolean.FALSE;
+		Boolean referenceB = referenceA;
 		try
 		{
-			if(checker.isBooleanDefault(this, referenceA))
+			if(checker.isBooleanEquals(this, referenceA, referenceB))
 			{
-				failer.failBooleanDefault(this, "referenceA");
+				failer.failBooleanEquals(this, "referenceA", "referenceB");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testBooleanDefaultFailMessage() {
-		Boolean referenceA = Boolean.FALSE;
+	public void testBooleanEqualsFailMessage() {
+		Boolean referenceA = Boolean.TRUE;
+		Boolean referenceB = referenceA;
 		try
 		{
-			if(checker.isBooleanDefault(this, referenceA))
+			if(checker.isBooleanEquals(this, referenceA, referenceB))
 			{
-				failer.failBooleanDefault(this, "referenceA", "additional info");
+				failer.failBooleanEquals(this, "referenceA", "referenceB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test
-	public void testBooleanNullNoFail() {
-		Boolean referenceA = null;
-		if(checker.isBooleanDefault(this, referenceA))
+	public void testBooleanEqualsNoFail() {
+		Boolean referenceA = Boolean.TRUE;
+		Boolean referenceB = !referenceA;
+		if(checker.isBooleanEquals(this, referenceA, referenceB))
 		{
-			failer.failBooleanDefault(this, "referenceA");
+			failer.failBooleanEquals(this, "referenceA", "referenceB");
 		}
-		assertTrue("Expected referenceA not to pass the check", true);
+		assertTrue("Expected referenceA & referenceB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
-	
-	@Test
-	public void testBooleanNotDefaultNoFail() {
-		Boolean referenceA = Boolean.TRUE;
-		if(checker.isBooleanDefault(this, referenceA))
-		{
-			failer.failBooleanDefault(this, "referenceA");
-		}
-		assertTrue("Expected referenceA not to pass the check", true);
-		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
-	}
-	
-	@Test(expected=FailFastException.class)
-	public void testBooleanChangedDefaultFail() {
-		Boolean referenceA = Boolean.TRUE;
-		checker.setBooleanDefault(referenceA);
-		try
-		{
-			if(checker.isBooleanDefault(this, referenceA))
-			{
-				failer.failBooleanDefault(this, "referenceA");
-			}
-		}
-		catch(FailFastException failFastException)
-		{
-			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
-			throw failFastException;
-		}
-	}
+
+***
+
+*BooleanEqualsTest.testBooleanEqualsFailMessage: Boolean 'referenceA'(true) is equal to Boolean 'referenceB'(true). Extra info goes here.*
+
+*BooleanEqualsTest.testBooleanEqualsFailNoMessage: Boolean 'referenceA'(false) is equal to Boolean 'referenceB'(false).*
