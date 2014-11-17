@@ -16,7 +16,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,13 +30,15 @@
 		{
 			if(checker.isStringEquals(this, referenceA, referenceB))
 			{
-				failer.failStringEquals(this, "referenceA", "referenceB", "additional info");
+				failer.failStringEquals(this, "referenceA", "referenceB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -49,3 +53,10 @@
 		assertTrue("Expected referenceA & referenceB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*StringEqualsTest.testStringEqualsFailMessage: String 'referenceA'(foo) is equal to String 'referenceB'(foo). Extra info goes here.*
+
+*StringEqualsTest.testStringEqualsFailNoMessage: String 'referenceA'() is equal to String 'referenceB'().*
+
