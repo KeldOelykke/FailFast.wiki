@@ -1,5 +1,7 @@
 [BooleanFalseTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/booleans/BooleanFalseTest.java):
 
+	// 3rd - normal cases
+	
 	@Test(expected=FailFastException.class)
 	public void testBooleanFalseFailNoMessage() {
 		Boolean referenceA = Boolean.FALSE;
@@ -13,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -24,13 +28,15 @@
 		{
 			if(checker.isBooleanFalse(this, referenceA))
 			{
-				failer.failBooleanFalse(this, "referenceA", "additional info");
+				failer.failBooleanFalse(this, "referenceA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -55,3 +61,9 @@
 		assertTrue("Expected referenceA not to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*BooleanFalseTest.testBooleanFalseFailNoMessage: Boolean 'referenceA'(false) is 'Boolean.False'(false).*
+
+*BooleanFalseTest.testBooleanFalseFailMessage: Boolean 'referenceA'(false) is 'Boolean.False'(false). Extra info goes here.*
