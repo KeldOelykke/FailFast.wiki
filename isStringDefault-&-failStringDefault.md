@@ -15,7 +15,9 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -26,13 +28,15 @@
 		{
 			if(checker.isStringDefault(this, referenceA))
 			{
-				failer.failStringDefault(this, "referenceA", "additional info");
+				failer.failStringDefault(this, "referenceA", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -72,6 +76,16 @@
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
+
+***
+
+*StringDefaultTest.testStringChangedDefaultFail: String 'referenceA'(foo) is default(foo).*
+
+*StringDefaultTest.testStringDefaultFailNoMessage: String 'referenceA'() is default().*
+
+*StringDefaultTest.testStringDefaultFailMessage: String 'referenceA'() is default(). Extra info goes here.*
