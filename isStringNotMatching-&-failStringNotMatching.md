@@ -10,13 +10,15 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -28,13 +30,15 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -46,13 +50,15 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -65,13 +71,15 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -82,7 +90,7 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		assertTrue("Expected referenceA & regex to pass the check", true);
@@ -97,13 +105,15 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -115,13 +125,15 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -132,7 +144,7 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		assertTrue("Expected referenceA & regex to pass the check", true);
@@ -146,7 +158,7 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex, "additional info");
+				failer.failStringNotMatching(this, "referenceA", "Extra info goes here");
 			}
 		}
 		assertTrue("Expected referenceA & regex to pass the check", true);
@@ -160,7 +172,7 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex);
+				failer.failStringNotMatching(this, "referenceA");
 			}
 		}
 		assertTrue("Expected referenceA & regex to pass the check", true);
@@ -174,9 +186,24 @@
 		{
 			if(checker.isStringNotMatching(this, referenceA, regex))
 			{
-				failer.failStringNotMatching(this, "referenceA", regex, "additional info");
+				failer.failStringNotMatching(this, "referenceA", "Extra info goes here");
 			}
 		}
 		assertTrue("Expected referenceA & regex to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*StringNotMatchingTest.testStringNonEmptyWithNullSubstringFail: String 'referenceA'(okay) is NOT a match(null).*
+
+*StringNotMatchingTest.testStringNonEmptyWithEmptySubstringFail: String 'referenceA'(okay) is NOT a match().*
+
+*StringNotMatchingTest.testStringEmptyWithNullSubstringFail: String 'referenceA'() is NOT a match(null).*
+
+*StringNotMatchingTest.testStringNullWithEmptySubstringFail: String 'referenceA'(null) is NOT a match().*
+
+*StringNotMatchingTest.testStringNullWithNullSubstringNoFail: String 'referenceA'(null) is NOT a match(null).*
+
+*StringNotMatchingTest.testStringNonEmptyWithNonMatchingSubstringFail: String 'referenceA'(okay) is NOT a match([cayo]{4}).*
+
