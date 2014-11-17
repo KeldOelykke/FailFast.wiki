@@ -5,54 +5,60 @@
 	@Test(expected=FailFastException.class)
 	public void testStringNullWithNullPostfixFail() {
 		String referenceA = null;
-		String referenceB = null;
+		String postfix = null;
 		try
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringEmptyWithNullPostfixFail() {
 		String referenceA = "";
-		String referenceB = null;
+		String postfix = null;
 		try
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithNullPostfixFail() {
 		String referenceA = "okay";
-		String referenceB = null;
+		String postfix = null;
 		try
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
@@ -60,105 +66,121 @@
 	@Test(expected=FailFastException.class)
 	public void testStringNullWithEmptyPostfixFail() {
 		String referenceA = null;
-		String referenceB = "";
+		String postfix = "";
 		try
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test
 	public void testStringEmptyWithEmptyPostfixNoFail() {
 		String referenceA = "";
-		String referenceB = "";
+		String postfix = "";
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & postfix to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test
 	public void testStringNonEmptyWithEmptyPostfixFail() {
 		String referenceA = "okay";
-		String referenceB = "";
+		String postfix = "";
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & postfix to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test(expected=FailFastException.class)
 	public void testStringNonEmptyWithNonMatchingPostfixFailMessage() {
 		String referenceA = "okay";
-		String referenceB = "xyz";
+		String postfix = "xyz";
 		try
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB", "addition info");
+				failer.failStringWithoutPostfix(this, "referenceA", "addition info");
 			}
 		}
 		catch(FailFastException failFastException)
 		{
 			assertEquals("Expected registered exception in failer", failFastException, failer.getFailFastExceptionOrNull());
+			System.out.println(failFastException.getMessage());
 			throw failFastException;
+
 		}
 	}
 	
 	@Test
 	public void testStringNonEmptyWithMatchingPostfixNoFail() {
 		String referenceA = "okay";
-		String referenceB = "y";
+		String postfix = "y";
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB");
+				failer.failStringWithoutPostfix(this, "referenceA");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & postfix to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test
 	public void testStringNonEmptyWithMatchingPostfix2NoFail() {
 		String referenceA = "okay";
-		String referenceB = "ay";
+		String postfix = "ay";
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB", "additional info");
+				failer.failStringWithoutPostfix(this, "referenceA", "Extra info goes here");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & postfix to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 	
 	@Test
 	public void testStringNonEmptyWithSelfPostfixNoFail() {
 		String referenceA = "okay";
-		String referenceB = referenceA;
+		String postfix = referenceA;
 		{
-			if(checker.isStringWithoutPostfix(this, referenceA, referenceB))
+			if(checker.isStringWithoutPostfix(this, referenceA, postfix))
 			{
-				failer.failStringWithoutPostfix(this, "referenceA", "referenceB", "additional info");
+				failer.failStringWithoutPostfix(this, "referenceA", "Extra info goes here");
 			}
 		}
-		assertTrue("Expected referenceA & referenceB to pass the check", true);
+		assertTrue("Expected referenceA & postfix to pass the check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
+
+***
+
+*StringWithoutPostfixTest.testStringNullWithNullPostfixFail: String 'referenceA'(null) does NOT have postfix(null).*
+
+*StringWithoutPostfixTest.testStringNullWithEmptyPostfixFail: String 'referenceA'(null) does NOT have postfix().*
+
+*StringWithoutPostfixTest.testStringNonEmptyWithNullPostfixFail: String 'referenceA'(okay) does NOT have postfix(null).*
+
+*StringWithoutPostfixTest.testStringNonEmptyWithNonMatchingPostfixFailMessage: String 'referenceA'(okay) does NOT have postfix(xyz). addition info.*
+
+*StringWithoutPostfixTest.testStringEmptyWithNullPostfixFail: String 'referenceA'() does NOT have postfix(null).*
