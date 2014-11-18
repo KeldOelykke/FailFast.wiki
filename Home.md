@@ -44,6 +44,8 @@
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotNull-&-failBooleanNotNull),
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanEquals-&-failBooleanEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotEquals-&-failBooleanNotEquals),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isBooleanSame-&-failBooleanSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotSame-&-failBooleanNotSame),
 * [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanFalse-&-failBooleanFalse),
 * [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanTrue-&-failBooleanTrue),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
@@ -54,6 +56,8 @@
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotNull-&-failEnumNotNull),
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isEnumEquals-&-failEnumEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotEquals-&-failEnumNotEquals),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isEnumSame-&-failEnumSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotSame-&-failEnumNotSame),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumDefault-&-failEnumDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotDefault-&-failEnumNotDefault).
 
@@ -62,6 +66,8 @@
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNull-&-failStringNotNull),
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringEquals-&-failStringEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEquals-&-failStringNotEquals),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isStringSame-&-failStringSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isStringNotSame-&-failStringNotSame),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isStringDefault-&-failStringDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault),
 * [Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringEmpty-&-failStringEmpty),
