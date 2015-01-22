@@ -1,15 +1,13 @@
 # General
 [Readme, License, Source & Jar](https://github.com/KeldOelykke/FailFast)
 
-![Cloudbees is Cool!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Built-on-CB-1.png)
-
 # Setup
 * [SFailFast](https://github.com/KeldOelykke/FailFast/wiki/SFailFast: Setup-&-Shutdown)
 
 # FailFast Exception Handling
 * [Threaded Application](https://github.com/KeldOelykke/FailFast/wiki/FailFast-exception-handling-in-a-threaded-application).
 
-# Primitive Checks - boolean
+# Primitive Checks - boolean (actually will be taken out soon, Boolean support first)
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueEquals-&-failBooleanValueEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotEquals-&-failBooleanValueNotEquals).
 * [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse),
@@ -17,7 +15,7 @@
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueDefault-&-failBooleanValueDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotDefault-&-failBooleanValueNotDefault).
 
-# Primitive Checks - float
+# Primitive Checks - float (actually will be taken out soon, Float support first)
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEquals-&-failFloatValueNotEquals).
 * [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEqualsAlmost-&-failFloatValueEqualsAlmost),
@@ -83,4 +81,4 @@
 * [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
-![You know it makes sense!](http://cloudbees.prod.acquia-sites.com/sites/default/files/styles/large/public/Button-Powered-by-CB.png)
+# Object Checks - Float (added in code - wiki will be updated soon)
