@@ -82,3 +82,5 @@
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
 # Object Checks - Float (added in code - wiki will be updated soon)
+
+# Object Checks - Integer (added in code - wiki will be updated soon)
