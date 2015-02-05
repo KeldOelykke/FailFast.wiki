@@ -68,6 +68,10 @@
 * [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isStringNotSame-&-failStringNotSame),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isStringDefault-&-failStringDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault),
+* [Less](TBD)
+* [Less | Equals](TBD)
+* [Greater](TBD)
+* [Greater | Equals](TBD)
 * [Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringEmpty-&-failStringEmpty),
 * [Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEmpty-&-failStringNotEmpty),
 * [Null | Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNullOrEmpty-&-failStringNullOrEmpty),
