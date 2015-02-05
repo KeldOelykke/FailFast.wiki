@@ -68,10 +68,10 @@
 * [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isStringNotSame-&-failStringNotSame),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isStringDefault-&-failStringDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault),
-* [Less]()
-* [Less | Equals]()
-* [Greater]()
-* [Greater | Equals]()
+* [Less (no wiki yet)]()
+* [Less | Equals (no wiki yet)]()
+* [Greater (no wiki yet)]()
+* [Greater | Equals (no wiki yet)]()
 * [Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringEmpty-&-failStringEmpty),
 * [Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEmpty-&-failStringNotEmpty),
 * [Null | Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNullOrEmpty-&-failStringNullOrEmpty),
@@ -85,6 +85,22 @@
 * [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
-# Object Checks - Float (added in code - wiki will be updated soon)
+# Object Checks - Float (no wiki yet)
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNull-&-failStringNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNull-&-failStringNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isStringSame-&-failStringSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isStringNotSame-&-failStringNotSame),
+* [Equals (no wiki yet)](),
+* [Not Equals (no wiki yet)]().
+* [Equals Almost (no wiki yet)](),
+* [Not Equals Almost (no wiki yet)]().
+* [Default (no wiki yet)](),
+* [Not Default (no wiki yet)]().
+* [Less (no wiki yet)](),
+* [Less or Equals (no wiki yet)]().
+* [Greater (no wiki yet)](),
+* [Greater or Equals (no wiki yet)]().
+* [Within (no wiki yet)](),
+* [Outside (no wiki yet)]().
 
-# Object Checks - Integer (added in code - wiki will be updated soon)
+# Object Checks - Integer (no wiki yet)
