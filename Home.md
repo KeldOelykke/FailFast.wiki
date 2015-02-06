@@ -86,10 +86,10 @@
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
 # Object Checks - Float (no wiki yet)
-* [Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNull-&-failStringNull),
-* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNotNull-&-failStringNotNull),
-* [Same](https://github.com/KeldOelykke/FailFast/wiki/isStringSame-&-failStringSame),
-* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isStringNotSame-&-failStringNotSame),
+* [Null (no wiki yet)](),
+* [Not Null (no wiki yet)](),
+* [Same (no wiki yet)](),
+* [Not Same (no wiki yet)](),
 * [Equals (no wiki yet)](),
 * [Not Equals (no wiki yet)]().
 * [Equals Almost (no wiki yet)](),
@@ -104,3 +104,19 @@
 * [Outside (no wiki yet)]().
 
 # Object Checks - Integer (no wiki yet)
+* [Null (no wiki yet)](),
+* [Not Null (no wiki yet)](),
+* [Same (no wiki yet)](),
+* [Not Same (no wiki yet)](),
+* [Equals (no wiki yet)](),
+* [Not Equals (no wiki yet)]().
+* [Equals Almost (no wiki yet)](),
+* [Not Equals Almost (no wiki yet)]().
+* [Default (no wiki yet)](),
+* [Not Default (no wiki yet)]().
+* [Less (no wiki yet)](),
+* [Less or Equals (no wiki yet)]().
+* [Greater (no wiki yet)](),
+* [Greater or Equals (no wiki yet)]().
+* [Within (no wiki yet)](),
+* [Outside (no wiki yet)]().
