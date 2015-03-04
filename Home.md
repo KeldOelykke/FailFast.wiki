@@ -49,6 +49,42 @@
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
 
+# Object Checks - Byte (no wiki yet)
+* [Null (no wiki yet)](),
+* [Not Null (no wiki yet)](),
+* [Same (no wiki yet)](),
+* [Not Same (no wiki yet)](),
+* [Equals (no wiki yet)](),
+* [Not Equals (no wiki yet)]().
+* [Equals Almost (no wiki yet)](),
+* [Not Equals Almost (no wiki yet)]().
+* [Default (no wiki yet)](),
+* [Not Default (no wiki yet)]().
+* [Less (no wiki yet)](),
+* [Less or Equals (no wiki yet)]().
+* [Greater (no wiki yet)](),
+* [Greater or Equals (no wiki yet)]().
+* [Within (no wiki yet)](),
+* [Outside (no wiki yet)]().
+
+# Object Checks - Character (no wiki yet)
+* [Null (no wiki yet)](),
+* [Not Null (no wiki yet)](),
+* [Same (no wiki yet)](),
+* [Not Same (no wiki yet)](),
+* [Equals (no wiki yet)](),
+* [Not Equals (no wiki yet)]().
+* [Equals Almost (no wiki yet)](),
+* [Not Equals Almost (no wiki yet)]().
+* [Default (no wiki yet)](),
+* [Not Default (no wiki yet)]().
+* [Less (no wiki yet)](),
+* [Less or Equals (no wiki yet)]().
+* [Greater (no wiki yet)](),
+* [Greater or Equals (no wiki yet)]().
+* [Within (no wiki yet)](),
+* [Outside (no wiki yet)]().
+
 # Object Checks - Enum
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isEnumNull-&-failEnumNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotNull-&-failEnumNotNull),
