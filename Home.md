@@ -92,11 +92,11 @@
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotDefault-&-failEnumNotDefault).
 
 # Object Checks - Float (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals),
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isFloatNull-&-failFloatNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotNull-&-failFloatNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isFloatSame-&-failFloatSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotSame-&-failFloatNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatEquals-&-failFloatEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotEquals-&-failFloatNotEquals).
 * [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatEqualsAlmost-&-failFloatEqualsAlmost),
 * [Not Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotEqualsAlmost-&-failFloatNotEqualsAlmost).
@@ -189,24 +189,3 @@
 * [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
-# Primitive Checks - boolean (actually will be taken out soon, Boolean support first)
-* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueEquals-&-failBooleanValueEquals),
-* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotEquals-&-failBooleanValueNotEquals).
-* [False](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueFalse-&-failBooleanValueFalse),
-* [True](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueTrue-&-failBooleanValueTrue),
-* [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueDefault-&-failBooleanValueDefault),
-* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanValueNotDefault-&-failBooleanValueNotDefault).
-
-# Primitive Checks - float (actually will be taken out soon, Float support first)
-* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals),
-* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEquals-&-failFloatValueNotEquals).
-* [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEqualsAlmost-&-failFloatValueEqualsAlmost),
-* [Not Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotEqualsAlmost-&-failFloatValueNotEqualsAlmost).
-* [Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueDefault-&-failFloatValueDefault),
-* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueNotDefault-&-failFloatValueNotDefault).
-* [Less](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueLess-&-failFloatValueLess),
-* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueLessEquals-&-failFloatValueLessEquals).
-* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueGreater-&-failFloatValueGreater),
-* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueGreaterEquals-&-failFloatValueGreaterEquals).
-* [Within](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueWithin-&-failFloatValueWithin),
-* [Outside](https://github.com/KeldOelykke/FailFast/wiki/IsFloatValueOutside-&-failFloatValueOutside).
