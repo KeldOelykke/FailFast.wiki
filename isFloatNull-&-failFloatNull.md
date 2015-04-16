@@ -1,4 +1,4 @@
-[FloatInsideTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatInsideTest.java):
+[FloatNullTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatNullTest.java):
 
 	// 3rd - normal cases
 	
