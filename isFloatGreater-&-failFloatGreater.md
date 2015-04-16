@@ -1,16 +1,16 @@
-[FloatValueGreaterTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/floats/FloatValueGreaterTest.java):
+[FloatGreaterTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatGreaterTest.java):
 
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueGreaterFailNoMessage() {
+	public void testComparableGreaterFailNoMessage() {
 		float valueA = 0.125f;
 		float valueB = 0.124f;
 		try
 		{
-			if(checker.isFloatValueGreater(this, valueA, valueB))
+			if(checker.isFloatGreater(this, valueA, valueB))
 			{
-				failer.failFloatValueGreater(this, "valueA", "valueB");
+				failer.failFloatGreater(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -23,14 +23,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueGreaterFailMessage() {
+	public void testComparableGreaterFailMessage() {
 		float valueA = 0.125f;
 		float valueB = 0.124f;
 		try
 		{
-			if(checker.isFloatValueGreater(this, valueA, valueB))
+			if(checker.isFloatGreater(this, valueA, valueB))
 			{
-				failer.failFloatValueGreater(this, "valueA", "valueB", "Extra info goes here");
+				failer.failFloatGreater(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -43,19 +43,20 @@
 	}
 	
 	@Test
-	public void testFloatValueGreaterNoFail() {
+	public void testComparableGreaterNoFail() {
 		float valueA = 0.122f;
 		float valueB = 0.123f;
-		if(checker.isFloatValueGreater(this, valueA, valueB))
+		if(checker.isFloatGreater(this, valueA, valueB))
 		{
-			failer.failFloatValueGreater(this, "valueA", "valueB");
+			failer.failFloatGreater(this, "valueA", "valueB");
 		}
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
+
 ***
 
-*FloatValueGreaterTest.testFloatValueGreaterFailNoMessage: float 'valueA'(0.125) is greater than float 'valueB'(0.124).*
+*FloatGreaterTest.testComparableGreaterFailMessage: Float 'valueA'(0.125) is greater than Float 'valueB'(0.124). Extra info goes here.*
 
-*FloatValueGreaterTest.testFloatValueGreaterFailMessage: float 'valueA'(0.125) is greater than float 'valueB'(0.124). Extra info goes here.*
+*FloatGreaterTest.testComparableGreaterFailNoMessage: Float 'valueA'(0.125) is greater than Float 'valueB'(0.124).*
