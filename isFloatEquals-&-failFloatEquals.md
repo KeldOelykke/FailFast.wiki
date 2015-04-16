@@ -1,16 +1,16 @@
-[FloatValueEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/floats/FloatValueEqualsTest.java):
+[FloatEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatEqualsTest.java):
 
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueEqualsFailNoMessage() {
+	public void testObjectEqualsFailNoMessage() {
 		float valueA = 0.123f;
 		float valueB = valueA;
 		try
 		{
-			if(checker.isFloatValueEquals(this, valueA, valueB))
+			if(checker.isFloatEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueEquals(this, "valueA", "valueB");
+				failer.failFloatEquals(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -23,14 +23,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueEqualsFailMessage() {
+	public void testObjectEqualsFailMessage() {
 		float valueA = 0.1234f;
 		float valueB = valueA;
 		try
 		{
-			if(checker.isFloatValueEquals(this, valueA, valueB))
+			if(checker.isFloatEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueEquals(this, "valueA", "valueB", "Extra info goes here");
+				failer.failFloatEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -43,12 +43,12 @@
 	}
 	
 	@Test
-	public void testFloatValueEqualsNoFail() {
+	public void testObjectEqualsNoFail() {
 		float valueA = 0.1234f;
 		float valueB = 0.123f;
-		if(checker.isFloatValueEquals(this, valueA, valueB))
+		if(checker.isFloatEquals(this, valueA, valueB))
 		{
-			failer.failFloatValueEquals(this, "valueA", "valueB");
+			failer.failFloatEquals(this, "valueA", "valueB");
 		}
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
@@ -56,6 +56,6 @@
 
 ***
 
-*FloatValueEqualsTest.testFloatValueEqualsFailMessage: float 'valueA'(0.1234) is equal to float 'valueB'(0.1234). Extra info goes here.*
+*FloatEqualsTest.testObjectEqualsFailNoMessage: Float 'valueA'(0.123) is equal to Float 'valueB'(0.123).*
 
-*FloatValueEqualsTest.testFloatValueEqualsFailNoMessage: float 'valueA'(0.123) is equal to float 'valueB'(0.123).*
+*FloatEqualsTest.testObjectEqualsFailMessage: Float 'valueA'(0.1234) is equal to Float 'valueB'(0.1234). Extra info goes here.*
