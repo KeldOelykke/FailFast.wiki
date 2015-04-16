@@ -91,7 +91,7 @@
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumDefault-&-failEnumDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isEnumNotDefault-&-failEnumNotDefault).
 
-# Object Checks - Float (no wiki yet)
+# Object Checks - Float
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isFloatNull-&-failFloatNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotNull-&-failFloatNotNull),
 * [Same](https://github.com/KeldOelykke/FailFast/wiki/isFloatSame-&-failFloatSame),
