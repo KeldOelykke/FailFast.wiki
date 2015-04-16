@@ -1,16 +1,17 @@
-[FloatValueLessEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/floats/FloatValueLessEqualsTest.java):
+[FloatLessEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatLessEqualsTest.java):
 
+	
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueLessFailNoMessage() {
+	public void testComparableLessFailNoMessage() {
 		float valueA = -0.123f;
 		float valueB = 0.123f;
 		try
 		{
-			if(checker.isFloatValueLessEquals(this, valueA, valueB))
+			if(checker.isFloatLessOrEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueLessEquals(this, "valueA", "valueB");
+				failer.failFloatLessOrEquals(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -23,14 +24,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueLessFailMessage() {
+	public void testComparableLessFailMessage() {
 		float valueA = 0.123f;
 		float valueB = 0.124f;
 		try
 		{
-			if(checker.isFloatValueLessEquals(this, valueA, valueB))
+			if(checker.isFloatLessOrEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueLessEquals(this, "valueA", "valueB", "Extra info goes here");
+				failer.failFloatLessOrEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -43,14 +44,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueEqualsFailNoMessage() {
+	public void testComparableEqualsFailNoMessage() {
 		float valueA = 0.124f;
 		float valueB = 0.124f;
 		try
 		{
-			if(checker.isFloatValueLessEquals(this, valueA, valueB))
+			if(checker.isFloatLessOrEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueLessEquals(this, "valueA", "valueB");
+				failer.failFloatLessOrEquals(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -63,14 +64,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueEqualsFailMessage() {
+	public void testComparableEqualsFailMessage() {
 		float valueA = -0.124f;
 		float valueB = -0.124f;
 		try
 		{
-			if(checker.isFloatValueLessEquals(this, valueA, valueB))
+			if(checker.isFloatLessOrEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueLessEquals(this, "valueA", "valueB", "Extra info goes here");
+				failer.failFloatLessOrEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -83,12 +84,12 @@
 	}
 	
 	@Test
-	public void testFloatValueLessEqualsNoFail() {
+	public void testComparableLessOrEqualsNoFail() {
 		float valueA = 0.124f;
 		float valueB = 0.123f;
-		if(checker.isFloatValueLessEquals(this, valueA, valueB))
+		if(checker.isFloatLessOrEquals(this, valueA, valueB))
 		{
-			failer.failFloatValueLessEquals(this, "valueA", "valueB");
+			failer.failFloatLessOrEquals(this, "valueA", "valueB");
 		}
 		assertTrue("Expected valueA & valueB to pass the equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
@@ -96,10 +97,10 @@
 
 ***
 
-*FloatValueLessEqualsTest.testFloatValueLessFailMessage: float 'valueA'(0.123) is less than or equal to float 'valueB'(0.124). Extra info goes here.*
+*FloatLessOrEqualsTest.testComparableEqualsFailNoMessage: Float 'valueA'(0.124) is less than or equal to Float 'valueB'(0.124).*
 
-*FloatValueLessEqualsTest.testFloatValueEqualsFailMessage: float 'valueA'(-0.124) is less than or equal to float 'valueB'(-0.124). Extra info goes here.*
+*FloatLessOrEqualsTest.testComparableLessFailMessage: Float 'valueA'(0.123) is less than or equal to Float 'valueB'(0.124). Extra info goes here.*
 
-*FloatValueLessEqualsTest.testFloatValueLessFailNoMessage: float 'valueA'(-0.123) is less than or equal to float 'valueB'(0.123).*
+*FloatLessOrEqualsTest.testComparableEqualsFailMessage: Float 'valueA'(-0.124) is less than or equal to Float 'valueB'(-0.124). Extra info goes here.*
 
-*FloatValueLessEqualsTest.testFloatValueEqualsFailNoMessage: float 'valueA'(0.124) is less than or equal to float 'valueB'(0.124).*
+*FloatLessOrEqualsTest.testComparableLessFailNoMessage: Float 'valueA'(-0.123) is less than or equal to Float 'valueB'(0.123).*
