@@ -1,16 +1,16 @@
-[FloatValueNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/floats/FloatValueNotEqualsTest.java):
+[FloatNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatNotEqualsTest.java):
 
 	// 3rd - normal cases
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueNotEqualsFailNoMessage() {
+	public void testObjectNotEqualsFailNoMessage() {
 		float valueA = 0.123f;
 		float valueB = 0.1234f;
 		try
 		{
-			if(checker.isFloatValueNotEquals(this, valueA, valueB))
+			if(checker.isFloatNotEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueNotEquals(this, "valueA", "valueB");
+				failer.failFloatNotEquals(this, "valueA", "valueB");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -23,14 +23,14 @@
 	}
 	
 	@Test(expected=FailFastException.class)
-	public void testFloatValueNotEqualsFailMessage() {
+	public void testObjectNotEqualsFailMessage() {
 		float valueA = 0.1234f;
 		float valueB = 0.123f;
 		try
 		{
-			if(checker.isFloatValueNotEquals(this, valueA, valueB))
+			if(checker.isFloatNotEquals(this, valueA, valueB))
 			{
-				failer.failFloatValueNotEquals(this, "valueA", "valueB", "Extra info goes here");
+				failer.failFloatNotEquals(this, "valueA", "valueB", "Extra info goes here");
 			}
 		}
 		catch(FailFastException failFastException)
@@ -43,19 +43,20 @@
 	}
 	
 	@Test
-	public void testFloatValueNotEqualsNoFail() {
+	public void testObjectNotEqualsNoFail() {
 		float valueA = 0.1234f;
 		float valueB = valueA;
-		if(checker.isFloatValueNotEquals(this, valueA, valueB))
+		if(checker.isFloatNotEquals(this, valueA, valueB))
 		{
-			failer.failFloatValueNotEquals(this, "valueA", "valueB");
+			failer.failFloatNotEquals(this, "valueA", "valueB");
 		}
 		assertTrue("Expected valueA & valueB to pass the not-equals check", true);
 		assertNull("Expected no registered exception in failer", failer.getFailFastExceptionOrNull());
 	}
 
+
 ***
 
-*FloatValueNotEqualsTest.testFloatValueNotEqualsFailMessage: float 'valueA'(0.1234) is NOT equal to float 'valueB'(0.123). Extra info goes here.*
+*FloatNotEqualsTest.testObjectNotEqualsFailNoMessage: Float 'valueA'(0.123) is NOT equal to Float 'valueB'(0.1234).*
 
-*FloatValueNotEqualsTest.testFloatValueNotEqualsFailNoMessage: float 'valueA'(0.123) is NOT equal to float 'valueB'(0.1234).*
+*FloatNotEqualsTest.testObjectNotEqualsFailMessage: Float 'valueA'(0.1234) is NOT equal to Float 'valueB'(0.123). Extra info goes here.*
