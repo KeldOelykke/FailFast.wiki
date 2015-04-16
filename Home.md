@@ -96,18 +96,18 @@
 * [Not Null (no wiki yet)](),
 * [Same (no wiki yet)](),
 * [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatValueEquals-&-failFloatValueEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotEquals-&-failFloatNotEquals).
+* [Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatEqualsAlmost-&-failFloatEqualsAlmost),
+* [Not Equals Almost](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotEqualsAlmost-&-failFloatNotEqualsAlmost).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatDefault-&-failFloatDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isFloatNotDefault-&-failFloatNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isFloatLess-&-failFloatLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatLessEquals-&-failFloatLessEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isFloatGreater-&-failFloatGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isFloatGreaterEquals-&-failFloatGreaterEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isFloatInside-&-failFloatInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/IsFloatOutside-&-failFloatOutside).
 
 # Object Checks - Integer (no wiki yet)
 * [Null (no wiki yet)](),
