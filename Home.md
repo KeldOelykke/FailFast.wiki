@@ -34,16 +34,14 @@
 * [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isByteNotSame-&-failByteNotSame),
 * [Equals](https://github.com/KeldOelykke/FailFast/wiki/isByteEquals-&-failByteEquals),
 * [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isByteNotEquals-&-failByteNotEquals).
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isByteDefault-&-failByteDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isByteNotDefault-&-failByteNotDefault).
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isByteLess-&-failByteLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isByteLessOrEquals-&-failByteLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isByteGreater-&-failByteGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isByteGreaterOrEquals-&-failByteGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isByteInside-&-failByteInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isByteOutside-&-failByteOutside).
 
 # Object Checks - Character (no wiki yet)
 * [Null (no wiki yet)](),
@@ -188,4 +186,3 @@
 * [Without Postfix](https://github.com/KeldOelykke/FailFast/wiki/isStringWithoutPostfix-&-failStringWithoutPostfix),
 * [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
-
