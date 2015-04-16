@@ -27,17 +27,17 @@
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanDefault-&-failBooleanDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isBooleanNotDefault-&-failBooleanNotDefault).
 
-# Object Checks - Byte (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
+# Object Checks - Byte
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isByteNull-&-failByteNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isByteNotNull-&-failByteNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isByteSame-&-failByteSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isByteNotSame-&-failByteNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isByteEquals-&-failByteEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isByteNotEquals-&-failByteNotEquals).
 * [Equals Almost (no wiki yet)](),
 * [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isByteDefault-&-failByteDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isByteNotDefault-&-failByteNotDefault).
 * [Less (no wiki yet)](),
 * [Less or Equals (no wiki yet)]().
 * [Greater (no wiki yet)](),
