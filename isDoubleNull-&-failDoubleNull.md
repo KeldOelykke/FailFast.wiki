@@ -1,4 +1,4 @@
-[DoubleNullTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/strings/DoubleNullTest.java):
+[DoubleNullTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/doubles/DoubleNullTest.java):
 
 	// 3rd - normal cases
 	
