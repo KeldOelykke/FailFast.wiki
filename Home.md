@@ -59,23 +59,21 @@
 * [Inside](https://github.com/KeldOelykke/FailFast/wiki/isCharacterInside-&-failCharacterInside),
 * [Outside](https://github.com/KeldOelykke/FailFast/wiki/isCharacterOutside-&-failCharacterOutside).
 
-# Object Checks - Double (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+# Object Checks - Double
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNull-&-failDoubleNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNotNull-&-failDoubleNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isDoubleSame-&-failDoubleSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNotSame-&-failDoubleNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isDoubleEquals-&-failDoubleEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNotEquals-&-failDoubleNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isDoubleDefault-&-failDoubleDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNotDefault-&-failDoubleNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isDoubleLess-&-failDoubleLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isDoubleLessOrEquals-&-failDoubleLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isDoubleGreater-&-failDoubleGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isDoubleGreaterOrEquals-&-failDoubleGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isDoubleInside-&-failDoubleInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isDoubleOutside-&-failDoubleOutside).
 
 # Object Checks - Enum
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isEnumNull-&-failEnumNull),
