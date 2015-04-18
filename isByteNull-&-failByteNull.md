@@ -1,4 +1,4 @@
-[ByteNullTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/bytes/ByteNullTest.java):
+[ByteNullTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/bytes/ByteNullTest.java):
 
 	// 3rd - normal cases
 	
