@@ -1,4 +1,4 @@
-[CharacterNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/characters/CharacterNotEqualsTest.java):
+[CharacterNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/characters/CharacterNotEqualsTest.java):
 
 	// 3rd - normal cases
 	
