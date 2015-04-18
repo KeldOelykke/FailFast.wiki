@@ -1,4 +1,4 @@
-[ByteNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/bytes/ByteNotEqualsTest.java):
+[ByteNotEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/bytes/ByteNotEqualsTest.java):
 
 	// 3rd - normal cases
 	
