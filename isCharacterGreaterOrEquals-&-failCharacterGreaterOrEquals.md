@@ -1,4 +1,4 @@
-[CharacterGreaterOrEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/characters/CharacterGreaterOrEqualsTest.java):
+[CharacterGreaterOrEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/characters/CharacterGreaterOrEqualsTest.java):
 
 	// 3rd - normal cases
 	
