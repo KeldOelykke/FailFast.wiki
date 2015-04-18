@@ -1,4 +1,4 @@
-[CharacterGreaterTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/characters/CharacterGreaterTest.java):
+[CharacterGreaterTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/characters/CharacterGreaterTest.java):
 
 	// 3rd - normal cases
 	
