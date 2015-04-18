@@ -1,4 +1,4 @@
-[FloatGreaterEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatGreaterEqualsTest.java):
+[FloatGreaterOrEqualsTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/floats/FloatGreaterOrEqualsTest.java):
 
 	// 3rd - normal cases
 	
