@@ -1,4 +1,4 @@
-[ByteGreaterTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/primitives/bytes/ByteGreaterTest.java):
+[ByteGreaterTest.java](https://github.com/KeldOelykke/FailFast/blob/master/Java/UnitTests/src/starkcoder/failfast/unit/objects/bytes/ByteGreaterTest.java):
 
 	// 3rd - normal cases
 	
