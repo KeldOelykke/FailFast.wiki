@@ -168,10 +168,10 @@
 * [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isStringNotSame-&-failStringNotSame),
 * [Default](https://github.com/KeldOelykke/FailFast/wiki/isStringDefault-&-failStringDefault),
 * [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isStringNotDefault-&-failStringNotDefault),
-* [Less (no wiki yet)]()
-* [Less | Equals (no wiki yet)]()
-* [Greater (no wiki yet)]()
-* [Greater | Equals (no wiki yet)]()
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isStringLess-&-failStringLess)
+* [Less | Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringLessOrEquals-&-failStringLessOrEquals)
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isStringGreater-&-failStringGreater)
+* [Greater | Equals](https://github.com/KeldOelykke/FailFast/wiki/isStringGreaterOrEquals-&-failStringGreaterOrEquals)
 * [Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringEmpty-&-failStringEmpty),
 * [Not Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNotEmpty-&-failStringNotEmpty),
 * [Null | Empty](https://github.com/KeldOelykke/FailFast/wiki/isStringNullOrEmpty-&-failStringNullOrEmpty),
