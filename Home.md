@@ -43,23 +43,21 @@
 * [Inside](https://github.com/KeldOelykke/FailFast/wiki/isByteInside-&-failByteInside),
 * [Outside](https://github.com/KeldOelykke/FailFast/wiki/isByteOutside-&-failByteOutside).
 
-# Object Checks - Character (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+# Object Checks - Character
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isCharacterNull-&-failCharacterNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isCharacterNotNull-&-failCharacterNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isCharacterSame-&-failCharacterSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isCharacterNotSame-&-failCharacterNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isCharacterEquals-&-failCharacterEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isCharacterNotEquals-&-failCharacterNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isCharacterDefault-&-failCharacterDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isCharacterNotDefault-&-failCharacterNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isCharacterLess-&-failCharacterLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isCharacterLessOrEquals-&-failCharacterLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isCharacterGreater-&-failCharacterGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isCharacterGreaterOrEquals-&-failCharacterGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isCharacterInside-&-failCharacterInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isCharacterOutside-&-failCharacterOutside).
 
 # Object Checks - Double (no wiki yet)
 * [Null (no wiki yet)](),
