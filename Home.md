@@ -119,41 +119,37 @@
 * [Inside](https://github.com/KeldOelykke/FailFast/wiki/isIntegerInside-&-failIntegerInside),
 * [Outside](https://github.com/KeldOelykke/FailFast/wiki/isIntegerOutside-&-failIntegerOutside).
 
-# Object Checks - Long (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+# Object Checks - Long
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isLongNull-&-failLongNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isLongNotNull-&-failLongNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isLongSame-&-failLongSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isLongNotSame-&-failLongNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isLongEquals-&-failLongEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isLongNotEquals-&-failLongNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isLongDefault-&-failLongDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isLongNotDefault-&-failLongNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isLongLess-&-failLongLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isLongLessOrEquals-&-failLongLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isLongGreater-&-failLongGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isLongGreaterOrEquals-&-failLongGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isLongInside-&-failLongInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isLongOutside-&-failLongOutside).
 
-# Object Checks - Short (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+# Object Checks - Short
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isShortNull-&-failShortNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isShortNotNull-&-failShortNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isShortSame-&-failShortSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isShortNotSame-&-failShortNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isShortEquals-&-failShortEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isShortNotEquals-&-failShortNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isShortDefault-&-failShortDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isShortNotDefault-&-failShortNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isShortLess-&-failShortLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isShortLessOrEquals-&-failShortLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isShortGreater-&-failShortGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isShortGreaterOrEquals-&-failShortGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isShortInside-&-failShortInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isShortOutside-&-failShortOutside).
 
 # Object Checks - String
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isStringNull-&-failStringNull),
