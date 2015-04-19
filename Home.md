@@ -103,23 +103,21 @@
 * [Inside](https://github.com/KeldOelykke/FailFast/wiki/isFloatInside-&-failFloatInside),
 * [Outside](https://github.com/KeldOelykke/FailFast/wiki/IsFloatOutside-&-failFloatOutside).
 
-# Object Checks - Integer (no wiki yet)
-* [Null (no wiki yet)](),
-* [Not Null (no wiki yet)](),
-* [Same (no wiki yet)](),
-* [Not Same (no wiki yet)](),
-* [Equals (no wiki yet)](),
-* [Not Equals (no wiki yet)]().
-* [Equals Almost (no wiki yet)](),
-* [Not Equals Almost (no wiki yet)]().
-* [Default (no wiki yet)](),
-* [Not Default (no wiki yet)]().
-* [Less (no wiki yet)](),
-* [Less or Equals (no wiki yet)]().
-* [Greater (no wiki yet)](),
-* [Greater or Equals (no wiki yet)]().
-* [Within (no wiki yet)](),
-* [Outside (no wiki yet)]().
+# Object Checks - Integer
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isIntegerNull-&-failIntegerNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isIntegerNotNull-&-failIntegerNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isIntegerSame-&-failIntegerSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isIntegerNotSame-&-failIntegerNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isIntegerEquals-&-failIntegerEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isIntegerNotEquals-&-failIntegerNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isIntegerDefault-&-failIntegerDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isIntegerNotDefault-&-failIntegerNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isIntegerLess-&-failIntegerLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isIntegerLessOrEquals-&-failIntegerLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isIntegerGreater-&-failIntegerGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isIntegerGreaterOrEquals-&-failIntegerGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isIntegerInside-&-failIntegerInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isIntegerOutside-&-failIntegerOutside).
 
 # Object Checks - Long (no wiki yet)
 * [Null (no wiki yet)](),
