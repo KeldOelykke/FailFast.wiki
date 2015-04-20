@@ -177,7 +177,7 @@
 * [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
 
-# Object Checks - UUID (v. 1.1+)
+# Object Checks - UUID (1.1+)
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isUuidNull-&-failUuidNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isUuidNotNull-&-failUuidNotNull),
 * [Same](https://github.com/KeldOelykke/FailFast/wiki/isUuidSame-&-failUuidSame),
