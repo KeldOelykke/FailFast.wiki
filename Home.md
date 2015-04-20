@@ -176,3 +176,19 @@
 * [Without Postfix](https://github.com/KeldOelykke/FailFast/wiki/isStringWithoutPostfix-&-failStringWithoutPostfix),
 * [Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringMatching-&-failStringMatching),
 * [Not Matching](https://github.com/KeldOelykke/FailFast/wiki/isStringNotMatching-&-failStringNotMatching).
+
+# Object Checks - UUID (since v. 1.1)
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isUuidNull-&-failUuidNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isUuidNotNull-&-failUuidNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isUuidSame-&-failUuidSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isUuidNotSame-&-failUuidNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isUuidEquals-&-failUuidEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isUuidNotEquals-&-failUuidNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isUuidDefault-&-failUuidDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isUuidNotDefault-&-failUuidNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isUuidLess-&-failUuidLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isUuidLessOrEquals-&-failUuidLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isUuidGreater-&-failUuidGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isUuidGreaterOrEquals-&-failUuidGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isUuidInside-&-failUuidInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isUuidOutside-&-failUuidOutside).
