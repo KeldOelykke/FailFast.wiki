@@ -59,6 +59,22 @@
 * [Inside](https://github.com/KeldOelykke/FailFast/wiki/isCharacterInside-&-failCharacterInside),
 * [Outside](https://github.com/KeldOelykke/FailFast/wiki/isCharacterOutside-&-failCharacterOutside).
 
+# Object Checks - Date (since v.1.1)
+* [Null](https://github.com/KeldOelykke/FailFast/wiki/isDateNull-&-failDateNull),
+* [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isDateNotNull-&-failDateNotNull),
+* [Same](https://github.com/KeldOelykke/FailFast/wiki/isDateSame-&-failDateSame),
+* [Not Same](https://github.com/KeldOelykke/FailFast/wiki/isDateNotSame-&-failDateNotSame),
+* [Equals](https://github.com/KeldOelykke/FailFast/wiki/isDateEquals-&-failDateEquals),
+* [Not Equals](https://github.com/KeldOelykke/FailFast/wiki/isDateNotEquals-&-failDateNotEquals).
+* [Default](https://github.com/KeldOelykke/FailFast/wiki/isDateDefault-&-failDateDefault),
+* [Not Default](https://github.com/KeldOelykke/FailFast/wiki/isDateNotDefault-&-failDateNotDefault).
+* [Less](https://github.com/KeldOelykke/FailFast/wiki/isDateLess-&-failDateLess),
+* [Less or Equals](https://github.com/KeldOelykke/FailFast/wiki/isDateLessOrEquals-&-failDateLessOrEquals).
+* [Greater](https://github.com/KeldOelykke/FailFast/wiki/isDateGreater-&-failDateGreater),
+* [Greater or Equals](https://github.com/KeldOelykke/FailFast/wiki/isDateGreaterOrEquals-&-failDateGreaterOrEquals).
+* [Inside](https://github.com/KeldOelykke/FailFast/wiki/isDateInside-&-failDateInside),
+* [Outside](https://github.com/KeldOelykke/FailFast/wiki/isDateOutside-&-failDateOutside).
+
 # Object Checks - Double
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNull-&-failDoubleNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isDoubleNotNull-&-failDoubleNotNull),
