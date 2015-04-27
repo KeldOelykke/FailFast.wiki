@@ -1,5 +1,5 @@
 # General - Project Info, License, Source, Jars, CI, Demo, etc. 
-[Readme](https://github.com/KeldOelykke/FailFast)
+* [Readme](https://github.com/KeldOelykke/FailFast)
 
 # Setup
 * [SFailFast](https://github.com/KeldOelykke/FailFast/wiki/SFailFast: Setup-&-Shutdown)
