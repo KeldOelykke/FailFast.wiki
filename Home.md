@@ -2,7 +2,7 @@
 * [Readme](https://github.com/KeldOelykke/FailFast)
 
 # Setup
-* [SFailFast](https://github.com/KeldOelykke/FailFast/wiki/SFailFast: Setup-&-Shutdown)
+* [Trinity Setup](https://github.com/KeldOelykke/FailFast/wiki/SFailFast: Setup-&-Shutdown)
 
 # FailFast Exception Handling
 * [Threaded Application](https://github.com/KeldOelykke/FailFast/wiki/FailFast-exception-handling-in-a-threaded-application).
