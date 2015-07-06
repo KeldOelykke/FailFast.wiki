@@ -7,6 +7,11 @@
 # FailFast Exception Handling
 * [Threaded Application](https://github.com/KeldOelykke/FailFast/wiki/FailFast-exception-handling-in-a-threaded-application).
 
+
+# Exception Customization
+* [Customization using Call-Contract](https://github.com/KeldOelykke/FailFast/wiki/Exception-Customization-using-Call-Contract).
+
+
 # Object Checks - Object
 * [Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNull-&-failObjectNull),
 * [Not Null](https://github.com/KeldOelykke/FailFast/wiki/isObjectNotNull-&-failObjectNotNull),
