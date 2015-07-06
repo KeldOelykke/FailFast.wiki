@@ -8,8 +8,9 @@
 * [Threaded Application](https://github.com/KeldOelykke/FailFast/wiki/FailFast-exception-handling-in-a-threaded-application).
 
 
-# Exception Customization
-* [Customization using Call-Contract](https://github.com/KeldOelykke/FailFast/wiki/Exception-Customization-using-Call-Contract).
+# Exception Customizations
+* [Customizations using Call-Contract](https://github.com/KeldOelykke/FailFast/wiki/Exception-Customization-using-Call-Contract).
+* [Customizations using Failer](https://github.com/KeldOelykke/FailFast/wiki/Exception-Customization-using-Failer).
 
 
 # Object Checks - Object
