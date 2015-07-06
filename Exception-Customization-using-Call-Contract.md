@@ -84,3 +84,15 @@ At each call the default exception and message can be customized using the call 
 
 		}
 	}
+
+***
+
+*ExceptionMessages2CustomizeTest.testObjectNullContractCustomNullPointerExceptionNoMessage: Object 'referenceNull' is null.*
+
+*ExceptionMessages2CustomizeTest.testObjectNullContractCustomNullPointerExceptionMessage: Object 'referenceNull' is null.Extra info goes here.*
+
+*ExceptionMessages2CustomizeTest.testObjectNullContractCustomFailMessageFormat: I am so tired of Object 'referenceNull' being null.*
+
+*Object 'referenceNull' is null - reported by Caller 'ExceptionMessages2CustomizeTest.testObjectNullContractCustomFailMessageFormatAndArguments'.*
+
+
