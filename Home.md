@@ -9,7 +9,7 @@
 
 
 # Exception Customizations
-* [Default exception types and message formats](https://github.com/KeldOelykke/FailFast/wiki/Default-exception-types-and-messages).
+* [Default exception types and message formats](https://github.com/KeldOelykke/FailFast/wiki/Default-exception-types-and-message-formats).
 * [Customizations using Call-Contract](https://github.com/KeldOelykke/FailFast/wiki/Exception-Customization-using-Call-Contract).
 * [Customizations using Failer](https://github.com/KeldOelykke/FailFast/wiki/Exception-Customization-using-Failer).
 
